@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Computer Use Fix"
+  short_description: "Repair bundled Chrome and Computer Use plugins."
+  default_prompt: "Use $codex-computer-use-fix to diagnose and repair missing chrome@openai-bundled or computer-use@openai-bundled plugins on Windows."
